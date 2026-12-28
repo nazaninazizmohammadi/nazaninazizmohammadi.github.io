@@ -13,8 +13,8 @@ author_profile: true
 
 {% for post in site.talks reversed %}
   <article class="archive__item" itemscope itemtype="http://schema.org/CreativeWork">
-    <h2 class="archive__item-title"><a href="{{ post.url | relative_url }}">{{ post.title_fa | default: post.title }}</a></h2>
+    <h2 class="archive__item-title"><a href="{{ post.url_fa | default: post.url | relative_url }}">{{ post.title_fa | default: post.title }}</a></h2>
     <p class="page__meta">{{ post.date | date: "%Y" }}</p>
-    <p class="archive__item-excerpt">{{ post.type }}، {{ post.venue }}، {{ post.location }}</p>
+    <p class="archive__item-excerpt">{{ post.type_fa | default: post.type }}، {{ post.venue_fa | default: post.venue }}، {{ post.location_fa | default: post.location }}</p>
   </article>
 {% endfor %}

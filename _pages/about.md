@@ -30,6 +30,10 @@ I currently serve as a Senior Research Affiliate at Virginia Tech's Dataism Lab 
   </div>
 </section>
 
+## Recent news
+
+**28 December 2026:** My paper, *Who Gets to Claim Care? Administrative Discretion and Sex Work in Iran*, has been accepted for an individual paper presentation at the University of Malta's 2027 Conference on Gender and Sexualities (22–23 April 2027). The research draws on my legal and policy work on women's access to health and support services in Iran. [Read about the paper and view the poster](/talks/who-gets-to-claim-care/).
+
 ## Research areas
 
 * Gender equality and women's rights
